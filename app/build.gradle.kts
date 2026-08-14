@@ -11,9 +11,9 @@ android {
         applicationId = "br.com.sergioportari"
         minSdk = 24
         //noinspection OldTargetApi
-        targetSdk = 35
-        versionCode = 2
-        versionName = "1.01"
+        targetSdk = 36
+        versionCode = 3
+        versionName = "1.02"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         vectorDrawables {
